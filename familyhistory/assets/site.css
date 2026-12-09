@@ -78,6 +78,8 @@ blockquote.doc cite{display:block;font-style:normal;font-family:var(--font-mono)
 /* ---------- figures ---------- */
 figure.fig{margin:44px 0 48px}
 figure.fig .open{all:unset;display:block;cursor:zoom-in;margin:0 auto}
+figure.fig .open{width:100%;box-sizing:border-box}
+[id^="note-"],[id^="ref-"]{scroll-margin-top:80px}
 figure.fig .open:focus-visible{outline:2px solid var(--blue);outline-offset:6px}
 figure.fig.land{grid-column:wide}
 figure.fig.port .open{max-width:min(500px,100%)}
